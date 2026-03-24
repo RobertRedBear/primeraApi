@@ -1,0 +1,1 @@
+alter table medicos add column telefono varchar(15) not null ;
